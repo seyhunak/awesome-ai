@@ -376,6 +376,7 @@ See [Benchmarks → Agents & Tool Use](#agents--tool-use) for SWE-bench, Termina
 | [mcp-agent](https://github.com/lastmile-ai/mcp-agent) 🔓 | Build agents using MCP with composable workflow patterns |
 | [Cloudflare Remote MCP](https://developers.cloudflare.com/agents/model-context-protocol/) ☁️ | Deploy authenticated remote MCP servers on Workers |
 | [Docker MCP Toolkit](https://docs.docker.com/ai/mcp-catalog-and-toolkit/) 🔓 | Containerized, signed MCP servers with a managed gateway |
+| [Emisar](https://emisar.dev/docs/mcp-reference) | Governed infrastructure access over MCP, with approval gates, self-hosted runners and audit records |
 | [MCP Gateway (IBM)](https://github.com/IBM/mcp-context-forge) 🔓 | Federate, secure and observe many MCP servers behind one endpoint |
 
 ### Directories & Ecosystem
