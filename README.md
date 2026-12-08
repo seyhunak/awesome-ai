@@ -1210,6 +1210,7 @@ The format is portable; the same `SKILL.md` works across a growing set of agents
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) ☁️ | Caching, rate limiting and observability in front of any provider |
 | [Kong AI Gateway](https://konghq.com/products/kong-ai-gateway) 🔓 ☁️ | Enterprise API gateway extended with AI-specific plugins |
 | [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) 🔓 | CNCF-aligned gateway for LLM/AI traffic |
+| [Kaeso](https://github.com/logicplanes/kaeso) 🔓 | Self-hosted gateway with per-key spend limits, request cost logs and model fallbacks |
 | [Prompt caching](https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching) | Often the single largest cost lever — cache stable prefixes |
 | [Batch APIs](https://docs.anthropic.com/en/docs/build-with-claude/batch-processing) | ~50% discounts for asynchronous, non-latency-sensitive work |
 
