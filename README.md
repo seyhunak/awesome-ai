@@ -651,6 +651,7 @@ The format is portable; the same `SKILL.md` works across a growing set of agents
 | [Chainlit](https://github.com/Chainlit/chainlit) 🔓 | Build and ship conversational AI UIs in pure Python |
 | [Gradio](https://github.com/gradio-app/gradio) ⭐ 🔓 | Turn any model into a shareable web demo in a few lines |
 | [Streamlit](https://github.com/streamlit/streamlit) 🔓 | Data and AI apps in Python, no frontend required |
+| [Unique Interface](https://github.com/uniqueopensource/unique-interface) 🔓 | Turn a Python function into a browser app with chat, streaming and file uploads |
 | [assistant-ui](https://github.com/assistant-ui/assistant-ui) 🔓 | Composable React primitives for chat and agent UIs |
 | [CopilotKit](https://github.com/CopilotKit/CopilotKit) 🔓 | Drop in-app copilots and agentic UX into React apps |
 
