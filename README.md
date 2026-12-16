@@ -1383,6 +1383,7 @@ The format is portable; the same `SKILL.md` works across a growing set of agents
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | All-in-one desktop/docker app for documents and agents |
 | [Jan](https://github.com/menloresearch/jan) | Offline-first, open-source ChatGPT alternative |
 | [Lobe Chat](https://github.com/lobehub/lobe-chat) | Modern multi-modal chat framework with a plugin ecosystem |
+| [next-vibe](https://github.com/techfreaque/next-vibe) 🔓 | Self-hostable multi-provider chat with uncensored model options, MCP tools and multi-user auth |
 | [Khoj](https://github.com/khoj-ai/khoj) | Self-hostable AI second brain over your own documents |
 | [Perplexica](https://github.com/ItzCrazyKns/Perplexica) | Open-source AI answer engine |
 | [SearXNG](https://github.com/searxng/searxng) | Privacy-respecting metasearch — the retrieval backbone for many OSS agents |
