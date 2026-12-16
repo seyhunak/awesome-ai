@@ -757,6 +757,7 @@ The format is portable; the same `SKILL.md` works across a growing set of agents
 | [W&B Weave](https://github.com/wandb/weave) 🔓 ☁️ | Tracing and evaluation inside the Weights & Biases ecosystem |
 | [Opik](https://github.com/comet-ml/opik) 🔓 ☁️ | Comet's open-source tracing, evaluation and guardrails |
 | [Helicone](https://github.com/Helicone/helicone) 🔓 ☁️ | One-line proxy for logging, caching, rate limiting and cost tracking |
+| [NeoMundi](https://github.com/neomundi-io/neomundi-runtime-measurement) ☁️ | Measures AI behavior during instrumented calls and links observations to evaluations and signed evidence |
 | [OpenLLMetry](https://github.com/traceloop/openllmetry) 🔓 | OpenTelemetry extensions for LLM apps — vendor-neutral by design |
 | [OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) 🆓 | The emerging standard semantic conventions for AI telemetry |
 | [Datadog LLM Observability](https://www.datadoghq.com/product/llm-observability/) 💰 ☁️ | LLM traces alongside your existing APM and infrastructure monitoring |
